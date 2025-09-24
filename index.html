@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="assets/img/favicon.ico">
+		<title>Home Page</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1758705928328"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1758705928328">
+		<link rel="preload" as="style" href="./css/webfonts.min.css">
+		<link rel="stylesheet" media="print" onload="this.onload=null;this.removeAttribute('media');" href="./css/webfonts.min.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<div data-fls-tagline="" class="tagline" role="region" aria-label="Special offer">
+				<img class="tagline__icon" src="./assets/img/icons/ticket-percent.svg" alt="" aria-hidden="true">
+				<p class="tagline__desc">30% off storewide — Limited time!</p>
+				<a href="#" class="tagline__link">
+					Shop Now
+					<img src="./assets/img/icons/arrow-right.svg" alt="" aria-hidden="true">
+				</a>
+				<button class="tagline__close" type="button" aria-label="Close banner">
+					<img src="./assets/img/icons/close.svg" alt="" width="28" height="28" aria-hidden="true">
+				</button>
+			</div>
+			<header data-fls-header="" class="header">
+				<nav class="nav" aria-label="Main navigation">
+					<div class="container header__container">
+						<div class="nav__row">
+							<div class="nav__logo">
+								<button data-fls-mobilebutton="" data-fls-menu="" class="nav__btn-mobile-nav menu__icon icon-menu" id="mobile-nav-btn" aria-label="Open main menu" aria-controls="mobile-nav" aria-expanded="false" type="button">
+									<img src="./assets/img/icons/menu.svg" alt="" aria-hidden="true">
+								</button>
+								<img class="header__logo" src="./assets/img/logo.svg" alt="Company logo">
+							</div>
+							<ul class="nav__list">
+								<li class="nav__item">
+									<a href="#!" class="nav__link">Home</a>
+								</li>
+								<li class="nav__item">
+									<button class="nav__link" aria-haspopup="true" aria-expanded="false">
+										Shop
+										<img src="./assets/img/icons/chevron-down.svg" alt="" aria-hidden="true">
+									</button>
+								</li>
+								<li class="nav__item">
+									<button class="nav__link" aria-haspopup="true" aria-expanded="false">
+										Product
+										<img src="./assets/img/icons/chevron-down.svg" alt="" aria-hidden="true">
+									</button>
+								</li>
+								<li class="nav__item">
+									<a href="#!" class="nav__link">Contact Us</a>
+								</li>
+							</ul>
+							<div class="nav__btns">
+								<button aria-label="Search" class="nav__btn nav__btn--search">
+									<img src="./assets/img/icons/search.svg" alt="" aria-hidden="true">
+								</button>
+								<button aria-label="User account" class="nav__btn nav__btn--user">
+									<img src="./assets/img/icons/user.svg" alt="" aria-hidden="true">
+								</button>
+								<button aria-label="Shopping cart" class="nav__btn nav__btn--cart">
+									<img src="./assets/img/icons/cart.svg" alt="" aria-hidden="true">
+									<div class="cart">
+										<span data-fls-addtocart="" class="cart__quantity nav__btn-count">0</span>
+									</div>
+								</button>
+							</div>
+							<!--
+<div data-fls-mobilenav class="mobile-nav">
+<div class="mobile-nav__top">
+<div class="mobile-nav__header">
+<a href="#!" class="logo logo--small">3legant<span>.</span></a>
+<button id="close-mobile-nav">
+<img src="@img/icons/close-nav.svg" alt="Close" />
+</button>
+</div>
+<form class="mobile-nav__search">
+<div class="mobile-nav__search-label">
+<img src="@img/icons/search.svg" alt="Search" />
+<input
+class="mobile-nav__search-input"
+type="text"
+placeholder="Search"
+/>
+</div>
+</form>
+<ul class="mobile-nav__list">
+<li class="mobile-nav__item">
+<a href="#!" class="mobile-nav__link">Home</a>
+</li>
+<li class="mobile-nav__item">
+<button href="#!" class="mobile-nav__link">
+Shop
+<img src="@img/icons/chevron-down.svg" alt="arrow" />
+</button>
+</li>
+<li class="mobile-nav__item">
+<button href="#!" class="mobile-nav__link">
+Product <img src="@img/icons/chevron-down.svg" alt="arrow" />
+</button>
+</li>
+<li class="mobile-nav__item">
+<a href="#!" class="mobile-nav__link">Contact Us</a>
+</li>
+</ul>
+</div>
+<div class="mobile-nav__bottom">
+<ul class="mobile-nav__list">
+<li class="mobile-nav__item mobile-nav__item--gray">
+<a href="#!" class="mobile-nav__link mobile-nav__link--gray"
+>Cart
+<span class="cart nav__btn">
+<img src="@img/icons/cart.svg" alt="Cart" />
+<span
+data-fls-addtocart
+class="cart__quantity nav__btn-count nav__btn-count--white"
+>0</span
+>
+</span>
+</a>
+</li>
+<li class="mobile-nav__item mobile-nav__item--gray">
+<a href="#!" class="mobile-nav__link mobile-nav__link--gray"
+>Wishlist
+<span class="cart nav__btn">
+<img src="@img/icons/heart.svg" alt="Heart" />
+<span
+data-fls-addtocart
+class="cart__quantity nav__btn-count nav__btn-count--white"
+>0</span
+>
+</span>
+</a>
+</li>
+</ul>
+<a href="#!" class="btn btn--wide">Sign In</a>
+<div class="mobile-nav__socials">
+<a href="instagram.com">
+<img src="@img/socials-black/instagram.svg" alt="instagram" />
+</a>
+<a href="facebook.com">
+<img src="@img/socials-black/facebook.svg" alt="facebook" />
+</a>
+<a href="youtube.com">
+<img src="@img/socials-black/youtube.svg" alt="youtube" />
+</a>
+</div>
+</div>
+</div>
+<div class="mobile-nav-fade"></div>
+-->
+							<nav data-fls-mobilenav="" class="mobile-nav" aria-label="Mobile menu" id="mobile-nav">
+								<div class="mobile-nav__top">
+									<div class="mobile-nav__header">
+										<a href="#!" class="logo logo--small">
+											3legant
+											<span>.</span>
+										</a>
+										<button id="close-mobile-nav" type="button" aria-label="Close menu">
+											<img src="./assets/img/icons/close-nav.svg" alt="" aria-hidden="true">
+										</button>
+									</div>
+									<form class="mobile-nav__search" role="search">
+										<label for="mobile-search" class="sr-only">Search</label>
+										<div class="mobile-nav__search-label">
+											<img src="./assets/img/icons/search.svg" alt="" aria-hidden="true">
+											<input id="mobile-search" class="mobile-nav__search-input" type="search" placeholder="Search" name="q">
+										</div>
+									</form>
+									<ul class="mobile-nav__list">
+										<li class="mobile-nav__item">
+											<a href="#!" class="mobile-nav__link">Home</a>
+										</li>
+										<li class="mobile-nav__item">
+											<button class="mobile-nav__link" aria-haspopup="true" aria-expanded="false">
+												Shop
+												<img src="./assets/img/icons/chevron-down.svg" alt="" aria-hidden="true">
+											</button>
+										</li>
+										<li class="mobile-nav__item">
+											<button class="mobile-nav__link" aria-haspopup="true" aria-expanded="false">
+												Product
+												<img src="./assets/img/icons/chevron-down.svg" alt="" aria-hidden="true">
+											</button>
+										</li>
+										<li class="mobile-nav__item">
+											<a href="#!" class="mobile-nav__link">Contact Us</a>
+										</li>
+									</ul>
+								</div>
+								<div class="mobile-nav__bottom">
+									<ul class="mobile-nav__list">
+										<li class="mobile-nav__item mobile-nav__item--gray">
+											<a href="#!" class="mobile-nav__link mobile-nav__link--gray">
+												Cart
+												<span class="cart nav__btn">
+													<img src="./assets/img/icons/cart.svg" alt="" aria-hidden="true">
+													<span data-fls-addtocart="" class="cart__quantity nav__btn-count nav__btn-count--white">0</span>
+												</span>
+											</a>
+										</li>
+										<li class="mobile-nav__item mobile-nav__item--gray">
+											<a href="#!" class="mobile-nav__link mobile-nav__link--gray">
+												Wishlist
+												<span class="cart nav__btn">
+													<img src="./assets/img/icons/heart.svg" alt="" aria-hidden="true">
+													<span data-fls-addtocart="" class="cart__quantity nav__btn-count nav__btn-count--white">0</span>
+												</span>
+											</a>
+										</li>
+									</ul>
+									<a href="#!" class="btn btn--wide">Sign In</a>
+									<div class="mobile-nav__socials">
+										<a href="https://instagram.com" aria-label="Instagram">
+											<img src="./assets/img/socials-black/instagram.svg" alt="" aria-hidden="true">
+										</a>
+										<a href="https://facebook.com" aria-label="Facebook">
+											<img src="./assets/img/socials-black/facebook.svg" alt="" aria-hidden="true">
+										</a>
+										<a href="https://youtube.com" aria-label="YouTube">
+											<img src="./assets/img/socials-black/youtube.svg" alt="" aria-hidden="true">
+										</a>
+									</div>
+								</div>
+							</nav>
+							<div class="mobile-nav-fade"></div>
+						</div>
+					</div>
+				</nav>
+			</header>
+			<main class="page page--home">
+				<section class="hero" aria-labelledby="hero-title">
+					<div class="container hero__container">
+						<div class="hero__content">
+							<h1 class="hero__title" id="hero-title">
+								Listen to
+								<span>amazing</span>
+								music sound
+							</h1>
+							<div class="hero__text">
+								<p>Experience music like never before.</p>
+							</div>
+							<a data-fls-button="" href="#" class="button">Shop Now</a>
+						</div>
+					</div>
+				</section>
+				<section class="arrivals" aria-labelledby="arrivals-title">
+					<div class="arrivals__container">
+						<div data-fls-fadein="" class="arrivals__row">
+							<div class="arrivals__title">
+								<h2 id="arrivals-title" class="slide-left headline-4">New Arrivals</h2>
+							</div>
+							<div class="arrivals__dots">
+								<div class="slide-right swiper-pagination" role="tablist" aria-label="Product navigation"></div>
+							</div>
+						</div>
+					</div>
+					<div class="container-right">
+						<div class="arrivals__slider">
+							<div data-fls-slider="" class="swiper" role="region" aria-labelledby="arrivals-title" aria-live="polite">
+								<div class="swiper-wrapper">
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Skullcandy Crusher ANC 2 Wireless Headphones - Black premium noise-canceling headphones" src="./assets/img/arrivals/01.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" type="button" class="button btn btn--small btn--wide" aria-label="Add Skullcandy Crusher ANC 2 Wireless Headphones to cart - $299.99">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Skullcandy - Crusher anc 2 wireless headphones</h3>
+												<div class="card__price">$299.99</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/02.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Studio Pro</h3>
+												<div class="card__price">$349.49</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/03.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Sony - WH-CH720N Wireless Noise Canceling</h3>
+												<div class="card__price">$149.99</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/04.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Skullcandy - Rail True Wireless Earbuds</h3>
+												<div class="card__price">$79.99</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/05.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Beats Studio Pro</h3>
+												<div class="card__price">$224.99</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/01.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Skullcandy - Crusher anc 2 wireless headphones</h3>
+												<div class="card__price">$299.99</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/02.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Studio Pro</h3>
+												<div class="card__price">$349.49</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/03.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Sony - WH-CH720N Wireless Noise Canceling</h3>
+												<div class="card__price">$149.99</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+									<div class="swiper-slide">
+										<article data-fls-card="" class="card">
+											<div class="card__picture">
+												<picture>
+													<img alt="Headphones" src="./assets/img/arrivals/04.webp">
+												</picture>
+												<div class="card__new">NEW</div>
+												<div class="card__fav">
+													<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+														<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+														</svg>
+													</button>
+												</div>
+												<div data-fls-addtocart-product="" class="product card__btn">
+													<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+												</div>
+											</div>
+											<div class="card__desc">
+												<div class="card__rating">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+													<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+												</div>
+												<h3 class="card__title card__title--elipsis">Skullcandy - Rail True Wireless Earbuds</h3>
+												<div class="card__price">$79.99</div>
+											</div>
+											<a href="#!" class="card__link"></a>
+										</article>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section data-fls-fadein="" class="collection" aria-labelledby="collection-title">
+					<div class="collection__container">
+						<div class="collection__title">
+							<h2 id="collection-title" class="slide-left headline-4">Shop Collection</h2>
+						</div>
+						<div class="parent collection__grid">
+							<div data-fls-parallax-parent="" class="parent plate plate--tall plate--01">
+								<div data-fls-parallax="" class="child plate__content">
+									<h3 class="plate__title">Headband</h3>
+									<a href="#!" class="plate__link" aria-label="View Headband collection">
+										Collection
+										<img src="./assets/img/icons/arrow-right-black.svg" alt="" aria-hidden="true">
+									</a>
+								</div>
+							</div>
+							<div data-fls-parallax-parent="" class="parent plate plate--02">
+								<div data-fls-parallax="" class="child plate__content">
+									<h3 class="plate__title">Earbuds</h3>
+									<a href="#!" class="plate__link" aria-label="View Earbuds collection">
+										Collection
+										<img src="./assets/img/icons/arrow-right-black.svg" alt="" aria-hidden="true">
+									</a>
+								</div>
+							</div>
+							<div data-fls-parallax-parent="" class="parent plate plate--03">
+								<div data-fls-parallax="" class="child plate__content">
+									<h3 class="plate__title">Accessories</h3>
+									<a href="#!" class="plate__link" aria-label="View Accessories collection">
+										Collection
+										<img src="./assets/img/icons/arrow-right-black.svg" alt="" aria-hidden="true">
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<div class="bestseller" aria-labelledby="arrivals-title">
+					<div class="bestseller__container">
+						<div class="bestseller__title">
+							<h2 id="arrivals-title" class="headline-4 fade-in">Best Seller</h2>
+						</div>
+						<div class="bestseller__cards">
+							<article data-fls-card="" class="card">
+								<div data-fls-addtocart-image="" class="card__picture">
+									<picture>
+										<img alt="Headphones Skullcandy" src="./assets/img/bestseller/01.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">Skullcandy - Crusher anc 2 wireless headphones</h3>
+									<div class="card__price">$299.99</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+							<article data-fls-card="" class="card">
+								<div class="card__picture">
+									<picture>
+										<img alt="Headphones" src="./assets/img/arrivals/02.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">JBL Reflect Flow Pro+ Bluetooth Truly Wireless Sports</h3>
+									<div class="card__price">$179.95</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+							<article data-fls-card="" class="card">
+								<div class="card__picture">
+									<picture>
+										<img alt="Headphones" src="./assets/img/arrivals/03.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">Sony - WH-CH720N Wireless Noise Canceling</h3>
+									<div class="card__price">$149.99</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+							<article data-fls-card="" class="card">
+								<div class="card__picture">
+									<picture>
+										<img alt="Headphones" src="./assets/img/arrivals/04.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">Sony - WH-CH720N Wireless Noise Canceling</h3>
+									<div class="card__price">$149.99</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+							<article data-fls-card="" class="card">
+								<div class="card__picture">
+									<picture>
+										<img alt="Headphones" src="./assets/img/arrivals/05.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">Beats Studio Pro</h3>
+									<div class="card__price">$224.99</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+							<article data-fls-card="" class="card">
+								<div class="card__picture">
+									<picture>
+										<img alt="Headphones" src="./assets/img/bestseller/06.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">JBL Reflect Flow Pro+ Bluetooth Truly Wireless Sports</h3>
+									<div class="card__price">$179.95</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+							<article data-fls-card="" class="card">
+								<div class="card__picture">
+									<picture>
+										<img alt="Headphones" src="./assets/img/bestseller/07.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">Bose QuietComfort Headphones</h3>
+									<div class="card__price">$349.00</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+							<article data-fls-card="" class="card">
+								<div class="card__picture">
+									<picture>
+										<img alt="Headphones" src="./assets/img/bestseller/08.webp">
+									</picture>
+									<div class="card__new">HOT</div>
+									<div class="card__fav">
+										<button type="button" class="btn-fav" aria-label="Add to favorites" aria-pressed="false">
+											<svg class="btn-fav__svg" width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path fill-rule="evenodd" clip-rule="evenodd" d="M10.577 5.76422C10.2546 6.07365 9.74548 6.07365 9.42304 5.76422L8.84604 5.2105C8.17068 4.56239 7.25832 4.16667 6.25004 4.16667C4.17897 4.16667 2.50004 5.8456 2.50004 7.91667C2.50004 9.90219 3.57486 11.5417 5.1265 12.8888C6.67947 14.237 8.53621 15.1312 9.64558 15.5876C9.87754 15.683 10.1225 15.683 10.3545 15.5876C11.4639 15.1312 13.3206 14.237 14.8736 12.8888C16.4252 11.5417 17.5 9.90218 17.5 7.91667C17.5 5.8456 15.8211 4.16667 13.75 4.16667C12.7418 4.16667 11.8294 4.56239 11.154 5.2105L10.577 5.76422ZM10 4.00798C9.0268 3.074 7.70545 2.5 6.25004 2.5C3.2585 2.5 0.833374 4.92512 0.833374 7.91667C0.833374 13.2235 6.64199 16.1542 9.01153 17.1289C9.64968 17.3914 10.3504 17.3914 10.9885 17.1289C13.3581 16.1542 19.1667 13.2235 19.1667 7.91667C19.1667 4.92512 16.7416 2.5 13.75 2.5C12.2946 2.5 10.9733 3.074 10 4.00798Z"></path>
+											</svg>
+										</button>
+									</div>
+									<div data-fls-addtocart-product="" class="product card__btn">
+										<button data-fls-addtocart-button="" class="button btn btn--small btn--wide">Add to cart</button>
+									</div>
+								</div>
+								<div class="card__desc">
+									<div class="card__rating">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+										<img src="./assets/img/icons/star.svg" alt="" aria-hidden="true">
+									</div>
+									<h3 class="card__title card__title--elipsis">AKG Y600NC Wireless</h3>
+									<div class="card__price">$349.99</div>
+								</div>
+								<a href="#!" class="card__link"></a>
+							</article>
+						</div>
+					</div>
+				</div>
+				<section class="promotion" aria-labelledby="promotion-title">
+					<div class="promotion__block">
+						<figure class="promotion__picture">
+							<picture>
+								<source media="(max-width: 300px)" srcset="./assets/img/promotion/bg-300.webp" type="image/webp">
+								<source media="(max-width: 400px)" srcset="./assets/img/promotion/bg-400.webp" type="image/webp">
+								<source media="(max-width: 600px)" srcset="./assets/img/promotion/bg-600.webp" type="image/webp">
+								<img class="promotion__image" alt="Promotional background with tech products" src="./assets/img/promotion/bg.webp">
+							</picture>
+						</figure>
+						<div class="promotion__content">
+							<div class="promotion__desc">
+								<p class="promotion__tagline">PROMOTION</p>
+								<h2 id="promotion-title" class="promotion__title">Hurry up! 40%&nbsp;OFF</h2>
+								<div class="promotion__text">
+									<p>Thousands of high tech are waiting for you</p>
+								</div>
+							</div>
+							<div class="promotion__timer" role="timer" aria-live="polite">
+								<p class="promotion__expires">Offer expires in:</p>
+								<div class="timer" aria-hidden="false">
+									<div class="timer__el">
+										<div class="timer__value" id="days" aria-label="Days left"></div>
+										<div class="timer__desc">Days</div>
+									</div>
+									<div class="timer__el">
+										<div class="timer__value" id="hours" aria-label="Hours left"></div>
+										<div class="timer__desc">Hours</div>
+									</div>
+									<div class="timer__el">
+										<div class="timer__value" id="minutes" aria-label="Minutes left"></div>
+										<div class="timer__desc">Minutes</div>
+									</div>
+									<div class="timer__el">
+										<div class="timer__value" id="seconds" aria-label="Seconds left"></div>
+										<div class="timer__desc">Seconds</div>
+									</div>
+								</div>
+							</div>
+							<div class="promotion__btn">
+								<a href="#!" class="button button--small" aria-label="Shop now and get 40 percent off">Shop now</a>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="values" aria-labelledby="values-title">
+					<div class="values__container">
+						<div class="values__grid">
+							<div data-fls-value="" class="value value--flip fade-in" role="group" aria-labelledby="value-title-1" aria-describedby="value-desc-1">
+								<img class="value__img" src="./assets/img/values/shipping.svg" alt="Shipping icon">
+								<h4 id="value-title-1" class="value__title">Free Shipping</h4>
+								<p id="value-desc-1" class="value__desc">Order above $200</p>
+							</div>
+							<div class="value fade-in" role="group" aria-labelledby="value-title-2" aria-describedby="value-desc-2">
+								<img class="value__img" src="./assets/img/values/finance.svg" alt="Finance icon">
+								<h4 id="value-title-2" class="value__title">Money-back</h4>
+								<p id="value-desc-2" class="value__desc">30 days guarantee</p>
+							</div>
+							<div class="value fade-in" role="group" aria-labelledby="value-title-3" aria-describedby="value-desc-3">
+								<img class="value__img" src="./assets/img/values/lock.svg" alt="Lock icon">
+								<h4 id="value-title-3" class="value__title">Secure Payments</h4>
+								<p id="value-desc-3" class="value__desc">Secured by Stripe</p>
+							</div>
+							<div class="value fade-in" role="group" aria-labelledby="value-title-4" aria-describedby="value-desc-4">
+								<img class="value__img" src="./assets/img/values/call.svg" alt="Call icon">
+								<h4 id="value-title-4" class="value__title">24/7 Support</h4>
+								<p id="value-desc-4" class="value__desc">Phone and Email support</p>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="newsletter" aria-labelledby="newsletter-title" aria-describedby="newsletter-desc">
+					<div class="newsletter__content">
+						<h2 id="newsletter-title" class="newsletter__title headline-4">Join Our Newsletter</h2>
+						<p id="newsletter-desc" class="newsletter__desc">Sign up for deals, new products and promotions</p>
+						<form data-fls-form="ajax" method="POST" action="/sendmail/index.php" class="form-newsletter" aria-label="Newsletter signup form">
+							<label for="newsletter-email" class="sr-only">Email address</label>
+							<img src="./assets/img/icons/email.svg" alt="" aria-hidden="true">
+							<input id="newsletter-email" required data-fls-form-errtext="Email error" data-fls-input="" type="email" name="email" class="form-newsletter__input" placeholder="Email" aria-describedby="newsletter-desc" autocomplete="email">
+							<button type="submit" class="form-newsletter__submit">Sign up</button>
+						</form>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer" role="contentinfo">
+				<div class="footer__container">
+					<div class="footer__row footer__row-top">
+						<div class="footer__title">
+							<div class="footer__logo" aria-label="3legant. Headphone Store">
+								3legant
+								<span>.</span>
+							</div>
+							<div class="footer__separator" aria-hidden="true"></div>
+							<div class="footer__store">Headphone Store</div>
+						</div>
+						<ul class="footer__nav" aria-label="Footer navigation">
+							<li>
+								<a href="#!">Home</a>
+							</li>
+							<li>
+								<a href="#!">Shop</a>
+							</li>
+							<li>
+								<a href="#!">Product</a>
+							</li>
+							<li>
+								<a href="#!">Blog</a>
+							</li>
+							<li>
+								<a href="#!">Contact Us</a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__row footer__row--border">
+						<div class="footer__copyrights">
+							<p>Copyright © 2023 3legant. All rights reserved</p>
+							<p class="footer__copyrights-links">
+								<a href="#!">Privacy Policy</a>
+								<a href="#!">Terms of Use</a>
+							</p>
+						</div>
+						<div class="footer__socials" aria-label="Follow us on social media">
+							<a href="#!" aria-label="Instagram">
+								<img src="./assets/img/socials/instagram.svg" alt="" aria-hidden="true">
+							</a>
+							<a href="#!" aria-label="Facebook">
+								<img src="./assets/img/socials/facebook.svg" alt="" aria-hidden="true">
+							</a>
+							<a href="#!" aria-label="YouTube">
+								<img src="./assets/img/socials/youtube.svg" alt="" aria-hidden="true">
+							</a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
